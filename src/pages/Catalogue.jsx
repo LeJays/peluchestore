@@ -9,7 +9,7 @@ export default function Catalogue() {
   const [newCat, setNewCat] = useState("");
   const [formPeluche, setFormPeluche] = useState({ categorie: '', prix_vente: '', taille: '', couleur: '' });
 
-  const listeCouleurs = ["Belge", "Blanc", "Marron", "Orange", "Rose", "Rose Saumon", "Rouge", "Violet"].sort();
+  const listeCouleurs = ["Belge", "Blanc", "Marron", "Orange", "Rose", "Rose Saumon", "Rouge", "Violet", "Bleu","Rose Bonbon","Noir"].sort();
 
   useEffect(() => { fetchData(); }, []);
 
